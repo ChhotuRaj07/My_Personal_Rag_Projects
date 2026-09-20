@@ -54,3 +54,4 @@ def collect(root="vault"):
             docs.append((str(p), read_html(p)))
 
     return docs
+
