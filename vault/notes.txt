@@ -1,0 +1,2 @@
+In Linux, use the chmod command to change file permissions.
+If YOU Show All List Command then You will Write ls Command.
